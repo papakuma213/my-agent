@@ -1,0 +1,15 @@
+.venv
+.vscode
+
+.codex
+
+.env
+
+__pycache__/
+*.pyc
+*.pyo
+
+.log
+
+rag_db/
+summary/
